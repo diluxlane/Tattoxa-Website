@@ -91,6 +91,20 @@
     if (e.key === 'Escape' && doc.body.classList.contains('menu-open')) closeMenu();
   });
 
+  /* ---------- dead links open the concept-project card ---------- */
+  doc.querySelectorAll('[data-credits-open]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      var card = doc.getElementById('credits');
+      if (!card) return;
+      card.hidden = false;
+      var toggleBtn = doc.querySelector('.credits-toggle');
+      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'true');
+      card.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+      if (hasGsap && !reduce) gsap.fromTo(card, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out' });
+    });
+  });
+
   /* ---------- credits ---------- */
   var creditsBtn = doc.querySelector('.credits-toggle');
   var credits = doc.getElementById('credits');
