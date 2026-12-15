@@ -26,7 +26,7 @@ closing call to action) and its motion.
 
 ## Credits
 
-- Inspired by Tattoxa (https://tattoxa.framer.website/), a tattoo studio template by Pixcut Studio LLC.
+- Inspired by Tattoxa, a tattoo studio template by Pixcut Studio LLC.
 - Concept project. Not affiliated with, endorsed by or commissioned by Pixcut Studio LLC or any studio.
 - Adapted by Zyberlane.
 - Presented by Zyberlane.

@@ -1,7 +1,6 @@
 # Credits
 
-Inspired by **Tattoxa** (https://tattoxa.framer.website/), a tattoo studio website template by
-Pixcut Studio LLC (https://www.framer.com/marketplace/templates/tattoxa/).
+Inspired by **Tattoxa**, a tattoo studio website template by Pixcut Studio LLC.
 
 This is a concept project. It is not affiliated with, endorsed by or commissioned by Pixcut
 Studio LLC or any tattoo studio, and it carries no commercial relationship with either.
